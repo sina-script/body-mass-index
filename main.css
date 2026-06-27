@@ -1,0 +1,108 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(70, 70, 70);
+}
+.form{
+    width: 25%;
+    height: 33%;
+    background-color: rgb(134, 134, 134);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 0px 0px 7px 3px rgb(53, 53, 53);
+}
+.form .height-input, .form .weight-input{
+    width: 80%;
+    height: 13%;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    color: gray;
+}
+.form .height-input:focus, .form .weight-input:focus{
+    outline: none;
+}
+.form .continue-button{
+    width: 50%;
+    height: 15%;
+    border-radius: 20px;
+    border: 2px solid blueviolet;
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 1rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.form .continue-button:hover{
+    color: white;
+    background-color: blueviolet;
+    transition: 0.2s;
+    box-shadow: 0px 0px 6px 2px rgba(49, 22, 74, 0.573);
+}
+.form small{
+    color: blueviolet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.modal-screen{
+    z-index: 2;
+    position: fixed;
+    width: 300px;
+    height: 350px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.modal-screen .close{
+    width: 25px;
+    height: 25px;
+    background-color: blueviolet;
+    border-radius: 5px;
+}
+.modal-screen .close:hover{
+    transition: 0.2s;
+    transform: scale(1.1);
+}
+.modal-screen .circle{
+    width: 190px;
+    height: 190px;
+    border-radius: 20%;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.modal-screen .circle .circle-title{
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1rem;
+}
+.modal-screen .circle .result-number{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 3rem;
+}
+.modal-screen .result-text{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+}
+.hidden{
+    display: none;
+}
+.underweight{
+    color: rgb(255, 213, 0);
+}
+.normal{
+    color: rgb(0, 206, 0);
+}
+.overweight{
+    color: red;
+}
